@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Step Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form class="regForm">
+
+<div class="info active">
+    <h1>Registration Form</h1>
+
+    <label>Name
+        <input type="text" name="name" placeholder="Enter your full name">
+    </label>
+
+    <label>Email</label>
+    <input type="email" name="email" placeholder="Enter your email address">
+
+    <label>Phone</label>
+    <input type="tel" name="phone" placeholder="Enter your phone number">
+
+    <label>Date of Birth</label>
+    <input type="date" name="dob">
+
+
+    <label>Adhaar Card</label>
+    <input type="file" name="aadhaar">
+
+    <button class="nextbtn">Next</button>
+</div>
+
+
+<div class="info">
+    <label>Parent / Guardian Name</label>
+    <input type="text" name="parentName">
+
+    <label>Parent / Guardian Phone</label>
+    <input type="tel" name="parentPhone">
+
+    <button class="nextbtn">Next</button>
+</div>
+
+<div class="info">
+    <label>Local Address</label>
+    <input type="text" name="localAddress">
+
+
+    <label>Permanent Address</label>
+    <input type="text" name="permanentAddress">
+
+    <button class="nextbtn">Next</button>
+</div>
+<div class="info">
+
+    <label>Last Attained Qualification</label>
+    <input type="text" name="qualification">
+
+    <label>Year</label>
+    <input type="text" name="year">
+
+    <label>College / University</label>
+    <input type="text" name="college">
+
+    <button class="nextbtn">Next</button>
+</div>
+
+<div class="info">
+    <label>Course</label>
+    <select name="course">
+        <option value="">Select a course</option>
+        <option>Core Java</option>
+        <option>Advanced Java</option>
+        <option>Node JS</option>
+        <option>Full Stack Development</option>
+    </select>
+
+    <button class="submitbtn">Submit</button>
+</div>
+
+</form>
+
+
+<script src="script.js"></script>
+</body>
+</html>
