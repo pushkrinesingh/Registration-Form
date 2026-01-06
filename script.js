@@ -20,5 +20,3 @@ nextBtn.forEach((btn) => {
     }
   });
 });
-
-
